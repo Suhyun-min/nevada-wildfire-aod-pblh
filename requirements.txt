@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+netCDF4
+pyhdf
+scipy
+statsmodels
+scikit-learn
+cdsapi
+requests
+xarray
+tqdm
+jupyter
+nbconvert
