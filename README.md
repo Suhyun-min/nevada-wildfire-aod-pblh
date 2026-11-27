@@ -4,7 +4,7 @@
 
 This project asks whether planetary boundary layer height (PBLH) is associated with aerosol optical depth (AOD) over Nevada and the Great Basin during the May to October 2020 wildfire season. Group comparisons without control variables show some association between PBLH and AOD, but PBLH was not a significant predictor in the multivariable regressions. Fire radiative power (FRP, from NASA FIRMS) was strongly associated with AOD and ranked first in Random Forest feature importance. Out-of-sample predictive skill was weak (Section 4).
 
-*Course project, Atmospheric Sciences, University of Nevada, Reno (2026).*
+*Course project, Atmospheric Sciences, University of Nevada, Reno.*
 
 ## 2. Background / Motivation
 
